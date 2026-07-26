@@ -1,0 +1,6 @@
+{
+  "name": "K-Culture Heritage Detective",
+  "description": "중학생을 위한 한국 문화재 현황, 시대별 비교, 소장처 찾기 및 탐정 퀴즈 데이터 탐색기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
